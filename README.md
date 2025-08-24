@@ -40,6 +40,7 @@ todolist/
 │       └── mock_store.go     # MockStore para testes
 ├── data/
 │   └── tasks.json            # Armazenamento de tarefas
+├── main.go
 ├── go.mod
 └── README.md
 ```
